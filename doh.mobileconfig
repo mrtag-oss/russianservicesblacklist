@@ -26,11 +26,11 @@
 				<key>PayloadDisplayName</key>
 				<string>russianservicesblacklist.duckdns.org DoH</string>
 				<key>PayloadIdentifier</key>
-				<string>com.apple.dnsSettings.managed.4f0ea5ab-c778-490f-bebf-0c34e7a0fbb6</string>
+				<string>com.apple.dnsSettings.managed.0172556c-b8e1-4630-abf5-debafcc0c447</string>
 				<key>PayloadType</key>
 				<string>com.apple.dnsSettings.managed</string>
 				<key>PayloadUUID</key>
-				<string>7E552BA5-18D0-4EA8-805E-03D6BBDFBD38</string>
+				<string>2140C53D-5104-4EBF-8090-DB6B83F37F06</string>
 				<key>PayloadVersion</key>
 				<integer>1</integer>
 			</dict>
@@ -40,7 +40,7 @@
 		<key>PayloadDisplayName</key>
 		<string>russianservicesblacklist.duckdns.org DoH</string>
 		<key>PayloadIdentifier</key>
-		<string>6593281F-E986-4040-BA91-2F68A0612FB2</string>
+		<string>464013BE-2098-40FE-9199-61D682041C88</string>
 		<key>PayloadRemovalDisallowed</key>
 		<false/>
 		<key>PayloadScope</key>
@@ -48,7 +48,7 @@
 		<key>PayloadType</key>
 		<string>Configuration</string>
 		<key>PayloadUUID</key>
-		<string>9BE9A56D-EF5C-41AB-8371-C9999E6E58BE</string>
+		<string>9CA159D0-DD26-4ECC-9970-1B68994AD935</string>
 		<key>PayloadVersion</key>
 		<integer>1</integer>
 	</dict>
