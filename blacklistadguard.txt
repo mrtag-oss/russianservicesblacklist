@@ -559,6 +559,16 @@ $jsonprune=candidate,jsonprune=conversationParams,jsonprune=vcp
 ||ifconfig.me^
 
 ||r-push.org^
+
+! Блокировка счетчиков и трекеров LiveInternet (основной сборщик статистики)
+||yadro.ru^
+||counter.yadro.ru^
+
+! Блокировка основного портала и всех его поддоменов (включая рекламные и трекинговые)
+||liveinternet.ru^
+
+! Блокировка короткого домена, используемого для редиректов и сбора кликов
+||li.ru^
 ||common.dot.dns.yandex.net^
 
 ||studilka.ru^
