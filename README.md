@@ -94,7 +94,7 @@ Astra Linux
 
 AmneziaVPN
 
-Windows:
+Windows и Android:
 
 Сделать настройки так как на скриншотах:
 
@@ -105,10 +105,6 @@ Windows:
 Linux:
 
 см. пункт Браузеры
-
-Android:
-
-см. Android 
 
 Дополнительно
 
