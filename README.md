@@ -65,7 +65,7 @@ Android
 
 macOS/iOS
 
-1. [Скачайте файл](https://github.com/mrtag-oss/russianservicesblacklist/blob/main/rsb.mobileconfig) .mobileconfig через браузер Safari на вашем устройстве. 
+1. [Скачайте файл](https://github.com/mrtag-oss/russianservicesblacklist/blob/main/doh.mobileconfig) .mobileconfig через браузер Safari на вашем устройстве. 
 2. Подтвердите загрузку профиля в появившемся окне.
 3. Перейдите в Настройки (Settings) на iOS или Системные настройки на macOS.
 4. Откройте раздел Профиль загружен (Profile Downloaded) или перейдите в Основные -> Профили и управление устройством.
